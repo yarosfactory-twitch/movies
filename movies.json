@@ -1779,5 +1779,18 @@
     "poster": "https://image.tmdb.org/t/p/w220_and_h330_face/w9OaiMp1jgqQwdq2pKhE8Ny1M79.jpg",
     "orderedBy": "bisenyan",
     "tmdbId": 916192
+  },
+  {
+    "title": "Сім самураїв",
+    "year": 1954,
+    "genre": [
+      "Бойовик",
+      "Драма"
+    ],
+    "watched": "2026-12-09",
+    "note": "Японія. 16 сторіччя. Країна потерпає від громадянської війни. Бідні селяни наймають сімох самураїв для захисту від ватаги бандитів.",
+    "poster": "https://image.tmdb.org/t/p/w220_and_h330_face/poS8HaNqQeDes3zgfpKOMpe5lxI.jpg",
+    "orderedBy": "firewoodt",
+    "tmdbId": 346
   }
 ]
