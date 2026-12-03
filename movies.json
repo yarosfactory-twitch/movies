@@ -1850,5 +1850,18 @@
     "poster": "https://image.tmdb.org/t/p/w220_and_h330_face/q0kcZqQmEf8rmoOjt3oI0ebmMZ1.jpg",
     "orderedBy": "tremereee",
     "tmdbId": 8066
+  },
+  {
+    "title": "Рей",
+    "year": 2004,
+    "genre": [
+      "Драма",
+      "Музика"
+    ],
+    "watched": "2026-12-16",
+    "note": "Рей Чарльз – легендарний музикант, що втратив зір у сім років. Пристрасть до музики і віра в себе допомогли йому зробити неможливе – досягти вершин музичної кар'єри і створити унікальний стиль гри, який увійшов в історію.",
+    "poster": "https://image.tmdb.org/t/p/w220_and_h330_face/lvym7pbpPXcc5sObffZyU2zWG7J.jpg",
+    "orderedBy": "fedoriv_jr",
+    "tmdbId": 1677
   }
 ]
