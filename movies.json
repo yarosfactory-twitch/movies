@@ -2089,5 +2089,19 @@
     "poster": "https://image.tmdb.org/t/p/w220_and_h330_face/5YNAx68oKkwCGCOKNqeiUI7kb9u.jpg",
     "orderedBy": "Nyannochka",
     "tmdbId": 197067
+  },
+  {
+    "title": "Лобстер",
+    "year": 2015,
+    "genre": [
+      "Комедія",
+      "Драма",
+      "Мелодрама"
+    ],
+    "watched": "2027-01-13",
+    "note": "Історія кохання, що розгортається в найближчому майбутньому, де самотніх людей арештовують і відправляють в моторошний готель. Там вони зобов’язані знайти собі пару за 45 днів. Якщо їм це не вдається, то їх перетворюють на тварин і відпускають до лісу.",
+    "poster": "https://image.tmdb.org/t/p/w220_and_h330_face/xvRXMldrR0Noj4R1F40mx4TFa2s.jpg",
+    "orderedBy": "g4rfilt",
+    "tmdbId": 254320
   }
 ]
